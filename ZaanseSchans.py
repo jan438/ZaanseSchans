@@ -15,7 +15,7 @@ pointsz = (52.48111, 4.81218, 52.47026, 4.82439)
 w_ha = (1932, 1973)
 xzs = 100
 yzs = 100
-
+scale = 0.04
 
 def scaleSVG(svgfile, scaling_factor):
     svg_root = load_svg_file(svgfile)
@@ -34,7 +34,7 @@ if sys.platform[0] == 'w':
     path = "C:/Users/janbo/OneDrive/Documents/GitHub/ZaanseSchans"
 os.chdir(path)
 my_canvas = canvas.Canvas("PDF/ZaanseSchans.pdf")
-my_canvas.drawImage("PDF/map.png", xzs, yzs, w_ha[0], w_ha[1])
+my_canvas.drawImage("PDF/map.png", xzs, yzs, w_ha[0] * scale, w_ha[1] * scale)
 renderPDF.draw(scaleSVG("SVG/DeZoeker.svg", 0.25), my_canvas, 300, 100)
 my_canvas.save()
 key = input("Wait")
