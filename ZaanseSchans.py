@@ -16,6 +16,7 @@ w_ha = (1932, 1973)
 xzs = 100
 yzs = 100
 scale = 0.2
+geodata = []
 
 def scaleSVG(svgfile, scaling_factor):
     svg_root = load_svg_file(svgfile)
@@ -27,7 +28,15 @@ def scaleSVG(svgfile, scaling_factor):
     drawing.height = drawing.height * scaling_y
     drawing.scale(scaling_x, scaling_y)
     return drawing
-
+    
+file_to_open = "Data/geo.csv"    
+with open(file_to_open, 'r') as file:
+    csvreader = csv.reader(file, delimiter = ';')
+    count = 0
+    for row in csvreader:
+        geodata.append(row)
+        count += 1
+        
 if sys.platform[0] == 'l':
     path = "/home/jan/git/ZaanseSchans"
 if sys.platform[0] == 'w':
