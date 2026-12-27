@@ -28,10 +28,19 @@ def scaleSVG(svgfile, scaling_factor):
     drawing.height = drawing.height * scaling_y
     drawing.scale(scaling_x, scaling_y)
     return drawing
+def scale_to_img(lat_lon, points, w_h, factor):
+    old = (points[2], points[0])
+    new = (0, w_h[1])
+    y = ((lat_lon[0] - old[0]) * (new[1] - new[0]) / (old[1] - old[0]))
+    old = (points[1], points[3])
+    new = (0, w_h[0])
+    x = ((lat_lon[1] - old[0]) * (new[1] - new[0]) / (old[1] - old[0]))
+    return int(x) * factor, int(y * factor)
 def markplace(c, bx, by, lat, lon, points, w_h, color, factor, name, radius, lnk, displayname):
     c.setFillColor(HexColor(color))
     x = 0
     y = 0
+    print(bx, by, lat, lon, points)
     if lat < points[0] and lat > points[2] and lon > points[1] and lon < points[3]:
         (x, y) = scale_to_img((lat, lon), points, w_h, factor)
     c.circle(bx + x, by + y, radius, stroke=0, fill=1)    
