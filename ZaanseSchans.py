@@ -11,8 +11,8 @@ from reportlab.lib.units import inch, mm
 from svglib.svglib import svg2rlg, load_svg_file, SvgRenderer
 from reportlab.graphics import renderPDF
 
-pointsz = (52.48111, 4.81218, 52.47026, 4.82439)
-w_ha = (1932, 1973)
+pointszs = (52.48111, 4.81218, 52.47026, 4.82439)
+w_hzs = (1932, 1973)
 xzs = 100
 yzs = 100
 scale = 0.2
@@ -28,7 +28,13 @@ def scaleSVG(svgfile, scaling_factor):
     drawing.height = drawing.height * scaling_y
     drawing.scale(scaling_x, scaling_y)
     return drawing
-    
+def markplace(c, bx, by, lat, lon, points, w_h, color, factor, name, radius, lnk, displayname):
+    c.setFillColor(HexColor(color))
+    x = 0
+    y = 0
+    if lat < points[0] and lat > points[2] and lon > points[1] and lon < points[3]:
+        (x, y) = scale_to_img((lat, lon), points, w_h, factor)
+    c.circle(bx + x, by + y, radius, stroke=0, fill=1)    
 file_to_open = "Data/geo.csv"    
 with open(file_to_open, 'r') as file:
     csvreader = csv.reader(file, delimiter = ';')
@@ -43,7 +49,8 @@ if sys.platform[0] == 'w':
     path = "C:/Users/janbo/OneDrive/Documents/GitHub/ZaanseSchans"
 os.chdir(path)
 my_canvas = canvas.Canvas("PDF/ZaanseSchans.pdf")
-my_canvas.drawImage("PDF/map.png", xzs, yzs, w_ha[0] * scale, w_ha[1] * scale)
+my_canvas.drawImage("PDF/map.png", xzs, yzs, w_hzs[0] * scale, w_hzs[1] * scale)
+markplace(my_canvas, xzs, yzs, float(geodata[0][1]), float(geodata[0][2]), pointszs, w_hzs, '#00aaff', scale, geodata[0][0], 3.0, geodata[0][5], geodata[0][6])
 renderPDF.draw(scaleSVG("SVG/DeZoeker.svg", 0.25), my_canvas, xzs + 188, yzs + 199)
 my_canvas.save()
 key = input("Wait")
