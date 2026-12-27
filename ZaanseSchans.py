@@ -11,7 +11,11 @@ from reportlab.lib.units import inch, mm
 from svglib.svglib import svg2rlg, load_svg_file, SvgRenderer
 from reportlab.graphics import renderPDF
 
-pointsz = (52.5058, 4.6761, 52.4250, 4.7852)
+pointsz = (52.48111, 4.81218, 52.47026, 4.82439)
+w_ha = (1932, 1973)
+xzs = 100
+yzs = 100
+
 
 def scaleSVG(svgfile, scaling_factor):
     svg_root = load_svg_file(svgfile)
@@ -30,6 +34,7 @@ if sys.platform[0] == 'w':
     path = "C:/Users/janbo/OneDrive/Documents/GitHub/ZaanseSchans"
 os.chdir(path)
 my_canvas = canvas.Canvas("PDF/ZaanseSchans.pdf")
+my_canvas.drawImage("PDF/map.png", xzs, yzs, w_ha[0], w_ha[1])
 renderPDF.draw(scaleSVG("SVG/DeZoeker.svg", 0.25), my_canvas, 300, 100)
 my_canvas.save()
 key = input("Wait")
