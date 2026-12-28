@@ -44,14 +44,12 @@ def markplace(c, bx, by, lat, lon, points, w_h, color, factor, name, radius, lnk
     c.setFillColor(HexColor(color))
     x = 0
     y = 0
-    print(bx, by, lat, lon, points)
     if lat < points[0] and lat > points[2] and lon > points[1] and lon < points[3]:
         (x, y) = scale_to_img((lat, lon), points, w_h, factor)
-    c.circle(bx + x, by + y, radius, stroke=0, fill=1)    
-    renderPDF.draw(scaleSVG("SVG/" + name + ".svg", 0.1), my_canvas, xzs + x, yzs + y)
+    renderPDF.draw(scaleSVG("SVG/" + name + ".svg", 0.1), my_canvas, xzs + x - 3, yzs + y)
     c.setFont(zaanseschansfont, 5)
     c.setFillColor(HexColor("#000000"))
-    c.drawString(bx + x, by + y, displayname)
+    c.drawString(bx + x, by + y - 3, displayname)
        
 if sys.platform[0] == 'l':
     path = "/home/jan/git/ZaanseSchans"
