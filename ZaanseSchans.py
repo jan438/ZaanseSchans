@@ -61,6 +61,6 @@ my_canvas = canvas.Canvas("PDF/ZaanseSchans.pdf")
 my_canvas.drawImage("PDF/map.png", xzs, yzs, w_hzs[0] * scale, w_hzs[1] * scale)
 for i in range(countgeo):
    markplace(my_canvas, xzs, yzs, float(geodata[i][1]), float(geodata[i][2]), pointszs, w_hzs, '#00aaff', scale, geodata[i][0], 3.0, geodata[i][5], geodata[i][6])
-renderPDF.draw(scaleSVG("SVG/DeZoeker.svg", 0.25), my_canvas, xzs + 188, yzs + 199)
+renderPDF.draw(scaleSVG("SVG/DeZoeker.svg", 0.1), my_canvas, xzs + 188, yzs + 199)
 my_canvas.save()
 key = input("Wait")
