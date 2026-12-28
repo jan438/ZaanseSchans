@@ -11,8 +11,10 @@ from reportlab.lib.units import inch, mm
 from svglib.svglib import svg2rlg, load_svg_file, SvgRenderer
 from reportlab.graphics import renderPDF
 
-pointszs = (52.48111, 4.81218, 52.47026, 4.82439)
-w_hzs = (1932, 1973)
+#pointszs = (52.48111, 4.81218, 52.47026, 4.82439)
+pointszs = (52.47904, 4.81223, 52.47102, 4.82441)
+#w_hzs = (1932, 1973)
+w_hzs = (824, 890)
 xzs = 100
 yzs = 100
 scale = 0.2
