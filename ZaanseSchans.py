@@ -7,13 +7,15 @@ from pathlib import Path
 from datetime import datetime, date, timedelta
 from reportlab.pdfgen import canvas
 from reportlab.lib.colors import HexColor
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfbase.pdfmetrics import registerFontFamily
 from reportlab.lib.units import inch, mm
 from svglib.svglib import svg2rlg, load_svg_file, SvgRenderer
 from reportlab.graphics import renderPDF
 
-#pointszs = (52.48111, 4.81218, 52.47026, 4.82439)
+zaanseschansfont = "LiberationSerif"
 pointszs = (52.47904, 4.81223, 52.47102, 4.82441)
-#w_hzs = (1932, 1973)
 w_hzs = (824, 890)
 xzs = 100
 yzs = 100
@@ -47,6 +49,8 @@ def markplace(c, bx, by, lat, lon, points, w_h, color, factor, name, radius, lnk
         (x, y) = scale_to_img((lat, lon), points, w_h, factor)
     c.circle(bx + x, by + y, radius, stroke=0, fill=1)    
     renderPDF.draw(scaleSVG("SVG/" + name + ".svg", 0.1), my_canvas, xzs + x, yzs + y)
+    c.setFont(zaanseschansfont, 5)
+    c.setFillColor(HexColor("#000000"))
     c.drawString(bx + x, by + y, displayname)
        
 if sys.platform[0] == 'l':
@@ -54,6 +58,7 @@ if sys.platform[0] == 'l':
 if sys.platform[0] == 'w':
     path = "C:/Users/janbo/OneDrive/Documents/GitHub/ZaanseSchans"
 os.chdir(path)
+pdfmetrics.registerFont(TTFont('LiberationSerif', 'LiberationSerif-Regular.ttf'))
 file_to_open = "Data/geo.csv"    
 with open(file_to_open, 'r') as file:
     csvreader = csv.reader(file, delimiter = ';')
