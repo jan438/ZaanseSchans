@@ -17,7 +17,7 @@ pointszs = (52.47904, 4.81223, 52.47102, 4.82441)
 w_hzs = (824, 890)
 xzs = 100
 yzs = 100
-scale = 0.2
+scale = 0.5
 geodata = []
 
 def scaleSVG(svgfile, scaling_factor):
