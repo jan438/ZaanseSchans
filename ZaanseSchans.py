@@ -28,6 +28,7 @@ width = A4_width
 height = A4_height
 left_padding = 0
 bottom_padding = 0
+outsidearea = "#ffff7f"
 
 def scaleSVG(svgfile, scaling_factor):
     svg_root = load_svg_file(svgfile)
@@ -73,7 +74,7 @@ with open(file_to_open, 'r') as file:
         countgeo += 1
 my_canvas = canvas.Canvas("PDF/ZaanseSchans.pdf")
 my_canvas.setTitle("Zaanse Schans")
-my_canvas.setFillColorRGB(0,0,0)
+my_canvas.setFillColor(HexColor(outsidearea))
 my_canvas.rect(left_padding, bottom_padding, width, height, fill=1)
 my_canvas.drawImage("PDF/map.png", xzs, yzs, w_hzs[0] * scale, w_hzs[1] * scale)
 for i in range(countgeo):
