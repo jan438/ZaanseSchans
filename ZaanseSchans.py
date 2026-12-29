@@ -17,9 +17,9 @@ from reportlab.graphics import renderPDF
 zaanseschansfont = "LiberationSerif"
 pointszs = (52.47904, 4.81223, 52.47102, 4.82441)
 w_hzs = (824, 890)
-xzs = 100
+xzs = 25
 yzs = 100
-scale = 0.5
+scale = 0.7
 geodata = []
 
 def scaleSVG(svgfile, scaling_factor):
