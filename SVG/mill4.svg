@@ -4,9 +4,9 @@
 <svg
    version="1.1"
    id="svg1"
-   width="2598.6394"
-   height="3333.3337"
-   viewBox="0 0 2598.6394 3333.3337"
+   width="2503.72"
+   height="3138.2"
+   viewBox="0 0 2503.72 3138.1999"
    sodipodi:docname="mill4.svg"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -22,11 +22,11 @@
      borderopacity="0.25"
      inkscape:showpageshadow="2"
      inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
+     inkscape:pagecheckerboard="true"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="0.073500003"
-     inkscape:cx="1789.1156"
-     inkscape:cy="2238.0951"
+     inkscape:cx="1727.8911"
+     inkscape:cy="2170.0679"
      inkscape:window-width="1210"
      inkscape:window-height="933"
      inkscape:window-x="0"
@@ -34,12 +34,12 @@
      inkscape:window-maximized="1"
      inkscape:current-layer="group-R5">
     <inkscape:page
-       x="1.477005e-05"
-       y="6.1591876e-05"
+       x="0"
+       y="0"
        inkscape:label="1"
        id="page1"
-       width="2598.6394"
-       height="3333.3337"
+       width="2503.72"
+       height="3138.2"
        margin="0"
        bleed="0" />
   </sodipodi:namedview>
@@ -47,7 +47,7 @@
      id="g1"
      inkscape:groupmode="layer"
      inkscape:label="1"
-     transform="translate(-6190.4761,-5482.9932)">
+     transform="translate(-6247.5332,-5552.1067)">
     <g
        id="group-R5">
       <path
