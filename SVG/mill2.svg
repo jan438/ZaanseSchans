@@ -7,7 +7,7 @@
    width="3209.8132"
    height="3129.6133"
    viewBox="0 0 3209.8132 3129.6133"
-   sodipodi:docname="mill2a.svg"
+   sodipodi:docname="mill2.svg"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -22,7 +22,7 @@
      borderopacity="0.25"
      inkscape:showpageshadow="2"
      inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
+     inkscape:pagecheckerboard="true"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="0.073500003"
      inkscape:cx="-544.21766"
@@ -50,10 +50,6 @@
      transform="translate(-5894.4932,-799.57349)">
     <g
        id="group-R5">
-      <path
-         id="path2"
-         d="M 11918.367,11278.911 H 1251.7006 V 1945.5784 H 11918.367 v 9333.3326"
-         style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.133333" />
       <path
          id="path77"
          d="m 53554.6,53656.2 v -2766.1 c 0,0 -345.8,-4855.6 -3156.9,-7666.8 h -1052.3 c 0,0 -1292.9,-30 -1292.9,-1443.1 v -631.4 h 8117.8 75.2 v 15036.8 c -441.9,14.4 -2690.9,-35.1 -2690.9,-2529.4"
