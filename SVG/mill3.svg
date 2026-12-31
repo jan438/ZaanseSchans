@@ -4,11 +4,11 @@
 <svg
    version="1.1"
    id="svg1"
-   width="2705.5173"
-   height="3714.8699"
-   viewBox="0 0 2705.5173 3714.8699"
-   sodipodi:docname="mill3a.svg"
-   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   width="2256.5371"
+   height="3456.3652"
+   viewBox="0 0 2256.5371 3456.3653"
+   sodipodi:docname="mill3.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -22,11 +22,11 @@
      borderopacity="0.25"
      inkscape:showpageshadow="2"
      inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
+     inkscape:pagecheckerboard="true"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="0.073500003"
-     inkscape:cx="2312.9251"
-     inkscape:cy="965.98636"
+     inkscape:cx="1217.687"
+     inkscape:cy="755.10201"
      inkscape:window-width="1210"
      inkscape:window-height="933"
      inkscape:window-x="0"
@@ -40,8 +40,8 @@
        y="0"
        inkscape:label="1"
        id="page1"
-       width="10666.667"
-       height="9333.333"
+       width="2256.5371"
+       height="3456.3652"
        margin="0"
        bleed="0" />
   </sodipodi:namedview>
@@ -49,13 +49,9 @@
      id="g1"
      inkscape:groupmode="layer"
      inkscape:label="1"
-     transform="translate(-1550.4889,-5093.6969)">
+     transform="translate(-1822.5983,-5270.568)">
     <g
        id="group-R5">
-      <path
-         id="path2"
-         d="M 4256.0063,8808.5668 H 1550.4889 V 5093.6969 h 2705.5174 v 3714.8699"
-         style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.0423646" />
       <path
          id="path99"
          d="m 26005.3,13004.9 h -3897.1 v 0 -1686.1 h 5419.6 943.5 v 1686.1 h -2466"
