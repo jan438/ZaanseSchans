@@ -4,21 +4,19 @@ import subprocess
 potrace_path = r"PUT_YOUR_POTRACE_EXE_PATH_HERE"
 input_extensions = (".png", ".jpg", ".jpeg")
 output_folder = "SVG"
-os.makedirs(output_folder, exist_ok=True)
-for file in os.listdir("."):
-    if file.lower().endswith(input_extensions):
-        name = os.path.splitext(file)[0]
-        img = cv2.imread(file, cv2.IMREAD_GRAYSCALE)
-        _, bw = cv2.threshold(img, 200, 255, cv2.THRESH_BINARY)
-        pbm_file = f"{name}.pbm"
-        cv2.imwrite(pbm_file, bw)
-        svg_path = os.path.join(output_folder, f"{name}.svg")
-        subprocess.run([
+file = "Photos/De_Zoeker_LCD.jpg"
+img = cv2.imread(file, cv2.IMREAD_GRAYSCALE)
+_, bw = cv2.threshold(img, 200, 255, cv2.THRESH_BINARY)
+pbm_file = "Photos/De_Zoeker_LCD.pbm"
+cv2.imwrite(pbm_file, bw)
+svg_path = os.path.join(output_folder, "De_Zoeker_LCD.svg")
+subprocess.run([
             potrace_path,
             pbm_file,
             "-s",
             "-o",
             svg_path
         ], check=True)
-        os.remove(pbm_file)
-        print(f"Vector SVG created: {svg_path}")
+os.remove(pbm_file)
+print(f"Vector SVG created: {svg_path}")
+key = input("Wait")
