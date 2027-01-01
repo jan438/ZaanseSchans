@@ -1,7 +1,7 @@
 import os
 import cv2
 import subprocess
-potrace_path = r"PUT_YOUR_POTRACE_EXE_PATH_HERE"
+potrace_path = "potrace"
 input_extensions = (".png", ".jpg", ".jpeg")
 output_folder = "SVG"
 file = "Photos/De_Zoeker_LCD.jpg"
