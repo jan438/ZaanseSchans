@@ -3,7 +3,7 @@ import cv2
 import subprocess
 potrace_path = r"PUT_YOUR_POTRACE_EXE_PATH_HERE"
 input_extensions = (".png", ".jpg", ".jpeg")
-output_folder = "svg_vector_output"
+output_folder = "SVG"
 os.makedirs(output_folder, exist_ok=True)
 for file in os.listdir("."):
     if file.lower().endswith(input_extensions):
