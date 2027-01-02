@@ -1,6 +1,12 @@
 import os
+import sys
 import cv2
 import subprocess
+if sys.platform[0] == 'l':
+    path = "/home/jan/git/ZaanseSchans"
+if sys.platform[0] == 'w':
+    path = "C:/Users/janbo/OneDrive/Documents/GitHub/ZaanseSchans"
+os.chdir(path)
 potrace_path = r"potrace"
 input_extensions = (".png", ".jpg", ".jpeg")
 output_folder = "SVG"
