@@ -4,14 +4,6 @@ import cv2
 import subprocess
 import numpy as np
 
-# Loading our images
-# Background/Input image
-#background = cv2.imread('Assets/img1.jpg')  
-# Overlay image
-#overlay_image = cv2.imread('Assets/overlay3.png')  
-# Resize the overlay image to match the bg image dimensions
-#overlay_image = cv2.resize(overlay_image, (1000, 1000))
-#h, w = overlay_image.shape[:2]
 # Create a new np array
 #shapes = np.zeros_like(background, np.uint8)
 # Put the overlay at the bottom-right corner
@@ -41,6 +33,8 @@ os.makedirs(output_folder, exist_ok=True)
 for file in os.listdir("."):
     if file.lower().endswith(input_extensions):
         name = os.path.splitext(file)[0]
+        overlay_image = cv2.imread(file)[0]
+        h, w = overlay_image.shape[:2]
         img = cv2.imread(file, cv2.IMREAD_GRAYSCALE)
         _, bw = cv2.threshold(img, 150, 200, cv2.THRESH_BINARY)
         pbm_file = f"{name}.pbm"
