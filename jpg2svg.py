@@ -8,7 +8,7 @@ if sys.platform[0] == 'w':
     path = "C:/Users/janbo/OneDrive/Documents/GitHub/ZaanseSchans/Photos"
 os.chdir(path)
 potrace_path = r"potrace"
-input_extensions = (".png", ".jpg", ".jpeg")
+input_extensions = (".jpg", ".jpeg")
 output_folder = "SVG"
 os.makedirs(output_folder, exist_ok=True)
 for file in os.listdir("."):
