@@ -15,7 +15,7 @@ for file in os.listdir("."):
     if file.lower().endswith(input_extensions):
         name = os.path.splitext(file)[0]
         img = cv2.imread(file, cv2.IMREAD_GRAYSCALE)
-        _, bw = cv2.threshold(img, 100, 255, cv2.THRESH_BINARY)
+        _, bw = cv2.threshold(img, 150, 200, cv2.THRESH_BINARY)
         pbm_file = f"{name}.pbm"
         cv2.imwrite(pbm_file, bw)
         svg_path = os.path.join(output_folder, f"{name}.svg")
